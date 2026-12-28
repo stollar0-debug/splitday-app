@@ -1,0 +1,9 @@
+{
+  // Tells Cloudflare how to run the app. Nothing here needs changing.
+  "name": "splitday",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "durable_objects": { "bindings": [{ "name": "VAULT", "class_name": "Vault" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Vault"] }]
+}
